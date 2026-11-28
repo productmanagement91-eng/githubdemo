@@ -413,6 +413,25 @@ svg { display: block; }
 .empty-title { font-weight: 600; }
 .empty-text { color: var(--text-muted); font-size: 0.9rem; }
 
+/* Footer */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.footer-text strong { color: var(--accent); font-weight: 600; }
+.footer-voice {
+  display: flex;
+  justify-content: flex-end;
+  margin-left: auto;
+}
+
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* ---------- Responsive ---------- */
@@ -486,6 +505,8 @@ svg { display: block; }
   .select { flex: 1; }
   .btn-primary { flex: 1; }
   .delete-btn { opacity: 1; }
+  .footer { flex-direction: column; align-items: stretch; text-align: center; }
+  .footer-voice { align-self: flex-end; }
 }
 
 @media (max-width: 360px) {
